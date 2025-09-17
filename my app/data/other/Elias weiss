@@ -1,0 +1,67 @@
+Krinitzenstraße 66 suhl
+
+{
+    ],
+    "gender": "M",
+    "dob": null,
+    "phone": "+491706165326",
+    "emails": [
+      "elias.weiss.shl@icloud.com",
+      "elias.weiss.shl@gmail.com"
+    ]
+  },
+  "Accounts": {
+    "Discord": {
+      "username": "elias00101",
+      "id": "927726820734951434",
+      "database": "discord",
+      "joined_date": "2022-07-20T12:47:10Z",
+      "leak_id": "2935"
+    },
+    "Deezer": {
+      "username": "Anonymous",
+      "first_name": "Elias",
+      "last_name": "Weiss",
+      "gender": "M",
+      "language": "de",
+      "email": "elias.weiss.shl@gmail.com",
+      "device": "mobile",
+      "uid": "1507820742",
+      "created": "2017-04-29T00:00:00Z",
+      "country": "DE",
+      "breach": {
+        "label": "DEEZER COM 240M MUSIC 092019",
+        "breach_date": "2019-09",
+        "unverified": false,
+        "passwordless": true,
+        "compilation": false
+      }
+    }
+  },
+  "IDs": {
+    "uuid": "6f021e88-c3ba-4ab9-bc07-185ffaa5900b"
+  },
+  "Socials": {
+    "Telegram": "https://t.me/elias00101",
+    "PayPal": "https://www.paypal.com/paypalme/elias00101",
+    "Twitch": [
+      "https://www.twitch.tv/elias00101",
+      "https://www.twitch.tv/elias_00101"
+    ],
+    "Reddit": [
+      "https://www.reddit.com/user/elias00101/",
+      "https://www.reddit.com/user/elias-00101/"
+    ],
+    "TikTok": "https://www.tiktok.com/@elias00101",
+    "Snapchat": "https://www.snapchat.com/add/elyxa.lv",
+    "Instagram": "https://www.instagram.com/elias00101",
+    "YouTube": "https://www.youtube.com/channel/UCBFUM9d2c5p6n1KcerqE7wA"
+  },
+  "Metadata": {
+    "last_update": "2025-08-30T00:56:25.044Z",
+    "sources": [
+      "discord",
+      "deezer.com_2019"
+    ]
+  }
+}
